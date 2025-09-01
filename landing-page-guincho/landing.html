@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Auto Socorro Rápido</title>
+
+  <link href="https://fonts.googleapis.com/css2?family=Merienda:wght@300..900&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+
+  <style>
+    * {
+      margin: 0; 
+      padding: 0; 
+      box-sizing: border-box; 
+    }
+
+    body {
+      line-height: 1.6;
+      font-family: 'Roboto', sans-serif; /* Texto geral */
+    }
+
+    h1, h2, h3 {
+      font-family: 'Merienda', sans-serif; /* Títulos */
+    }
+
+    header, section, footer {padding: 50px 20px;}
+    
+    header {
+      background: url('img/guincho.jpg') center/cover no-repeat;
+      color: #ff0000;
+      text-align: center;
+      display: flex; flex-direction: column; justify-content: center; align-items: center;
+      height: 100vh;
+    }
+    header h1 {font-size: 2.5rem; margin-bottom: 20px;}
+    header p {font-size: 1.2rem; margin-bottom: 30px;}
+    header a {
+      background: #e63946;
+      color: #fff;
+      padding: 15px 25px;
+      border-radius: 8px;
+      text-decoration: none;
+      font-weight: bold;
+      font-family: 'Roboto', sans-serif;
+    }
+
+    section {max-width: 1100px; margin: auto;}
+    .servicos, .vantagens {
+      display: flex; gap: 20px; flex-wrap: wrap; justify-content: center;
+    }
+    .card {
+      flex: 1 1 250px;
+      background: #f8f9fa;
+      padding: 20px;
+      border-radius: 8px;
+      text-align: center;
+      box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+    }
+    .card h3 {margin-bottom: 10px; color: #333;}
+    
+    form {
+      display: flex; flex-direction: column; gap: 15px;
+      max-width: 500px; margin: auto;
+    }
+    form input, form textarea {
+      padding: 12px;
+      border: 1px solid #ccc;
+      border-radius: 6px;
+      font-family: 'Roboto', sans-serif;
+    }
+    form button {
+      padding: 15px;
+      background: #457b9d;
+      color: white;
+      border: none;
+      border-radius: 6px;
+      cursor: pointer;
+      font-family: 'Roboto', sans-serif;
+    }
+
+    footer {
+      background: #1d3557;
+      color: white;
+      text-align: center;
+      padding: 20px;
+    }
+
+    @media (max-width: 768px) {
+      header h1 {font-size: 2rem;}
+      header p {font-size: 1rem;}
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>Auto Socorro Rápido 24h</h1>
+    <p>Atendimento imediato em toda a região – Carros, motos e caminhonetes</p>
+    <a href="#contato">Solicitar Atendimento</a>
+  </header>
+
+  <section>
+    <h2>Sobre Nós</h2>
+    <p>Somos especialistas em guincho e auto socorro, com atendimento ágil e equipe preparada para qualquer emergência.</p>
+  </section>
+
+  <section>
+    <h2>Serviços</h2>
+    <div class="servicos">
+      <div class="card"><h3>Guincho 24h</h3><p>Pronto atendimento dia e noite.</p></div>
+      <div class="card"><h3>Carros e Motos</h3><p>Transporte seguro para veículos leves.</p></div>
+      <div class="card"><h3>Caminhonetes</h3><p>Equipamentos adequados para veículos maiores.</p></div>
+    </div>
+  </section>
+
+  <section>
+    <h2>Vantagens</h2>
+    <div class="vantagens">
+      <div class="card"><h3>Rapidez</h3><p>Chegamos em poucos minutos até você.</p></div>
+      <div class="card"><h3>Segurança</h3><p>Equipe treinada e veículos modernos.</p></div>
+      <div class="card"><h3>Preço Justo</h3><p>Transparência e ótimo custo-benefício.</p></div>
+    </div>
+  </section>
+
+  <section id="contato">
+    <h2>Entre em Contato</h2>
+    <form>
+      <input type="text" placeholder="Nome" required>
+      <input type="email" placeholder="E-mail" required>
+      <input type="tel" placeholder="Telefone" required>
+      <textarea rows="5" placeholder="Mensagem"></textarea>
+      <button type="submit">Enviar</button>
+    </form>
+  </section>
+
+  <footer>
+    <p>&copy; 2025 Auto Socorro Rápido | Atendimento 24h</p>
+  </footer>
+
+</body>
+</html>
